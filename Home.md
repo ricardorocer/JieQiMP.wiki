@@ -1,4 +1,4 @@
-🧙 Welcome to the JieQiMP wiki! 🧙
+# 🧙 Welcome to the JieQiMP wiki! 🧙
 
 ## Roles:
 
